@@ -1,0 +1,33 @@
+{
+  "common": {
+    "welcome": "Welcome to Exam Calculator",
+    "language_toggle": "Switch Language",
+    "offline": "Works Offline",
+    "share": "Share Calculator",
+    "reset": "Reset",
+    "calculate": "Calculate"
+  },
+  "calculators": {
+    "cgpa_to_percentage": "CGPA to Percentage",
+    "marks_to_percentage": "Marks to Percentage", 
+    "negative_marking": "Negative Marking Calculator",
+    "percentile_estimator": "Rank ↔ Percentile Estimator",
+    "attempt_planner": "Exam Attempt Planner"
+  },
+  "labels": {
+    "cgpa": "CGPA",
+    "percentage": "Percentage",
+    "multiplier": "Board Multiplier",
+    "marks_obtained": "Marks Obtained",
+    "total_marks": "Total Marks",
+    "correct_answers": "Correct Answers",
+    "wrong_answers": "Wrong Answers",
+    "unattempted": "Unattempted"
+  },
+  "results": {
+    "your_percentage": "Your Percentage: {{value}}%",
+    "your_score": "Your Score: {{value}}",
+    "accuracy": "Accuracy: {{value}}%",
+    "grade": "Grade: {{value}}"
+  }
+}

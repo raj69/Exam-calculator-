@@ -1,0 +1,33 @@
+{
+  "common": {
+    "welcome": "एग्जाम कैलकुलेटर में आपका स्वागत है",
+    "language_toggle": "भाषा बदलें",
+    "offline": "ऑफलाइन काम करता है",
+    "share": "कैलकुलेटर शेयर करें",
+    "reset": "रीसेट करें",
+    "calculate": "गणना करें"
+  },
+  "calculators": {
+    "cgpa_to_percentage": "सीजीपीए से प्रतिशत",
+    "marks_to_percentage": "अंक से प्रतिशत",
+    "negative_marking": "नकारात्मक अंकन कैलकुलेटर",
+    "percentile_estimator": "रैंक ↔ परसेंटाइल अनुमानक",
+    "attempt_planner": "परीक्षा प्रयास योजनाकार"
+  },
+  "labels": {
+    "cgpa": "सीजीपीए",
+    "percentage": "प्रतिशत",
+    "multiplier": "बोर्ड गुणक",
+    "marks_obtained": "प्राप्त अंक",
+    "total_marks": "कुल अंक",
+    "correct_answers": "सही उत्तर",
+    "wrong_answers": "गलत उत्तर",
+    "unattempted": "अनुत्तरित"
+  },
+  "results": {
+    "your_percentage": "आपका प्रतिशत: {{value}}%",
+    "your_score": "आपका स्कोर: {{value}}",
+    "accuracy": "सटीकता: {{value}}%",
+    "grade": "ग्रेड: {{value}}"
+  }
+}

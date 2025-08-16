@@ -1,5 +1,30 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+
+# Next JS Basic Project 
+(Dual Theme,Bi-langual,PWA)
+
+A brief description of what this project does and who it's for
+
+Project Setup + shadcn/ui + Theming
+    Theme toggle works and persists across sessions
+
+    PWA installable with proper icons
+
+    shadcn/ui components render correctly in both themes
+
+    Colors pass WCAG AA contrast requirements
+
+Core Architecture + i18n + State Management
+    Language toggle between English/Hindi works smoothly
+
+    Shareable URLs encode/decode calculator state correctly
+
+    Indian number formatting (1,25,000) displays properly
+
+    Form validation provides instant feedback
+    
+
 ## Getting Started
 
 First, run the development server:
